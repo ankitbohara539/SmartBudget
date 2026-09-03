@@ -1,0 +1,13 @@
+
+> smart-budget-frontend@0.1.0 dev
+> vinext dev --port 5173
+
+
+  vinext dev  (Vite 8.2.2)
+
+Using secrets defined in .env.local
+10:08:24 PM [vite] (ssr) [optimizer] scanning dependencies...
+10:08:24 PM [vite] (rsc) [optimizer] scanning dependencies...
+  ➜  Local:   http://localhost:5173/
+  ➜  Debug:   http://localhost:5173/__debug
+10:08:28 PM [vite] (client) [optimizer] bundling dependencies...
